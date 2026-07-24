@@ -1,0 +1,41 @@
+body{background-color: white}
+
+.header{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.navbar{
+    background-color:#040476;
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    padding:18px 40px;
+    gap:30px;
+}
+.logo{width: 200px;height: 117px;;border-radius: 1%; margin-right: auto; padding: 25px 30px ; text-align: center; }
+h1{text-align: center;  font: weight 800px; font-size: 50; color: #0d0a45; }
+.hhhh{text-align: center; color:rgb(99, 99, 99)}
+a{ text-decoration: none; color: #000; bottom: 10; }
+ul{font-weight: 850 ; font-size: 15;  text-align: left;  color: #fffdfd; ; text-decoration:none ;  display: flex;
+     justify-content:space-between;
+    align-items:center}
+.ss{width: 230px; height: 37px; padding: 55px;border: #000; background-color: rgb(254, 254, 255); border-radius: 18px; box-shadow: 2px 8px 19px rgba(7, 19, 98, 0.547); text-align: center; cursor: pointer; transition: 0.1s;}    
+h5{
+ background-color: rgb(193, 193, 193); border: 17px solid rgb(193, 193, 193); margin: 3px;
+margin-top: 35px; padding: 12px 0;
+text-align: center; border-top: 1px solid #ddd; 
+color:white;
+
+
+}
+.coll{
+    color: #FFC107;
+    padding:7px ;border:3px solid #686767;background-color:rgb(4, 4, 118) ;font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+display: flex;font-weight: 600; font-size: 20px;  text-align: right; border-radius: 1cap; text-align: right;
+}
+section{
+
+    margin-top:70px;
+}

@@ -1,0 +1,30 @@
+body{ background-color: rgb(252, 252, 252);}
+.fly{ text-decoration: solid;
+     text-transform:capitalize; 
+     color: rgb(5, 9, 48); height:20px; 
+     padding: 3px; border-radius: 8px;
+      background-color: darkcyan; 
+       color: rgb(255, 255, 255);}
+input{display: inline;
+    width: 15px;
+    height: 19px; }
+ h4{ color: black; }   
+ h2{ 
+    color: goldenrod;
+ }
+ .aff{
+    width: 60%;
+    margin: 40px auto;
+    padding: 20px;
+    background: linear-gradient(135deg,#d1d6fb,#0d1061);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.25);
+    opacity: 1;
+    transform: scale(1);
+    transition: .4s;
+}
