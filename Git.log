@@ -1,0 +1,92 @@
+2026-07-24 14:38:56.841 [info] [main] Log level: Info
+2026-07-24 14:38:56.841 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2026-07-24 14:38:56.842 [info] [main] Using git "2.55.0.windows.3" from "C:\Program Files\Git\cmd\git.exe"
+2026-07-24 14:38:56.842 [info] [Model][doInitialScan] Initial repository scan started
+2026-07-24 14:38:56.842 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-07-24 14:39:12.233 [info] [main] Log level: Info
+2026-07-24 14:39:12.233 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2026-07-24 14:39:12.580 [info] [main] Using git "2.55.0.windows.3" from "C:\Program Files\Git\cmd\git.exe"
+2026-07-24 14:39:12.581 [info] [Model][doInitialScan] Initial repository scan started
+2026-07-24 14:39:13.883 [info] > git rev-parse --show-toplevel [685ms]
+2026-07-24 14:39:14.279 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [372ms]
+2026-07-24 14:39:14.381 [info] [Model][openRepository] Opened repository (path): c:\Users\LENOVO\Desktop\Fs-Quiz
+2026-07-24 14:39:14.382 [info] [Model][openRepository] Opened repository (real path): c:\Users\LENOVO\Desktop\Fs-Quiz
+2026-07-24 14:39:14.383 [info] [Model][openRepository] Opened repository (kind): repository
+2026-07-24 14:39:14.410 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-07-24 14:39:16.604 [info] > git config --get --local core.virtualfilesystem [2197ms]
+2026-07-24 14:39:16.605 [warning] [Git][config] git config failed: Failed to execute git
+2026-07-24 14:39:16.608 [info] > git config --get commit.template [2090ms]
+2026-07-24 14:39:16.721 [info] [Git][getRemotes] No remotes found in the git config file
+2026-07-24 14:39:17.117 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [397ms]
+2026-07-24 14:39:17.118 [warning] [Git][getBranch] No such branch: main
+2026-07-24 14:39:17.418 [info] > git status -z -uall [279ms]
+2026-07-24 14:39:17.477 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [318ms]
+2026-07-24 14:39:18.060 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [480ms]
+2026-07-24 14:39:18.061 [warning] [Git][getBranch] No such branch: main
+2026-07-24 14:39:18.066 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for main: Error: No such branch: main.
+2026-07-24 14:39:18.150 [info] [Git][getRemotes] No remotes found in the git config file
+2026-07-24 14:39:18.376 [info] > git config --get commit.template [541ms]
+2026-07-24 14:39:18.475 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [354ms]
+2026-07-24 14:39:18.476 [info] fatal: bad revision 'refs/heads/main'
+2026-07-24 14:39:18.480 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2026-07-24 14:39:18.482 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [332ms]
+2026-07-24 14:39:18.483 [warning] [Git][getBranch] No such branch: main
+2026-07-24 14:39:19.177 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [679ms]
+2026-07-24 14:39:19.179 [info] > git check-ignore -v -z --stdin [706ms]
+2026-07-24 14:39:19.182 [info] > git status -z -uall [691ms]
+2026-07-24 14:39:19.246 [info] [Git][getRemotes] No remotes found in the git config file
+2026-07-24 14:39:19.464 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [218ms]
+2026-07-24 14:39:19.464 [warning] [Git][getBranch] No such branch: main
+2026-07-24 14:39:19.468 [info] > git config --get commit.template [237ms]
+2026-07-24 14:39:19.668 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [185ms]
+2026-07-24 14:39:19.672 [info] > git status -z -uall [198ms]
+2026-07-24 14:40:18.373 [info] > git -c user.useConfigOnly=true commit --quiet [215ms]
+2026-07-24 14:40:18.373 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "elarouisalmaa@gmail.com"
+
+
+  git config --global user.name "SALMA EL AROUI"
+  
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2026-07-24 14:40:18.518 [info] > git config --get-all SALMA EL AROUI [135ms]
+2026-07-24 14:40:18.525 [info] [Git][getRemotes] No remotes found in the git config file
+2026-07-24 14:40:18.675 [info] > git config --get commit.template [150ms]
+2026-07-24 14:40:18.678 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [147ms]
+2026-07-24 14:40:18.679 [warning] [Git][getBranch] No such branch: main
+2026-07-24 14:40:18.825 [info] > git status -z -uall [142ms]
+2026-07-24 14:40:18.833 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [143ms]
+2026-07-24 14:48:17.875 [info] > git -c user.useConfigOnly=true commit --quiet [364ms]
+2026-07-24 14:48:17.875 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "elarouisalmaa@gmail.com"
+  git config --global user.name "SALMA EL AROUI"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2026-07-24 14:48:18.027 [info] > git config --get-all user.name [145ms]
+2026-07-24 14:48:18.043 [info] [Git][getRemotes] No remotes found in the git config file
+2026-07-24 14:48:18.243 [info] > git config --get commit.template [204ms]
+2026-07-24 14:48:18.257 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [191ms]
+2026-07-24 14:48:18.258 [warning] [Git][getBranch] No such branch: main
+2026-07-24 14:48:18.412 [info] > git status -z -uall [146ms]
+2026-07-24 14:48:18.422 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [147ms]
